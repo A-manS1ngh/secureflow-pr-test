@@ -13,7 +13,7 @@ def get_user(db: sqlite3.Connection, name: str):
 
 def load_config(text: str):
     # Unsafe deserialization: yaml.load without SafeLoader runs arbitrary code (CWE-502).
-    return yaml.load(text)
+    return yaml.safe_load(text)
 
 
 def ping(host: str) -> int:
