@@ -4,3 +4,7 @@ import subprocess
 
 def trace(host: str) -> int:
     return subprocess.call("traceroute " + host, shell=True)
+
+
+if __name__ == "__main__":
+    trace(input("host: "))
